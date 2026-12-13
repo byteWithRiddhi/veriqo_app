@@ -1,0 +1,200 @@
+{
+  "info": {
+    "name": "Veriqo AI Shopping Platform API v1",
+    "description": "Postman test collection for Veriqo multi-category aspect-based sentiment analysis, personalized recommendations, comparison, and grounded shopping assistant.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:5000" },
+    { "key": "jwtToken", "value": "" }
+  ],
+  "item": [
+    {
+      "name": "01. Health Check",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/health"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Status 200', () => pm.response.to.have.status(200));",
+              "const json = pm.response.json();",
+              "pm.test('DB connected', () => pm.expect(json.data.database).to.eql('connected'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "02. Auth - Register",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/v1/auth/register",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Aarav Sharma\",\n  \"email\": \"aarav.postman@veriqo.edu\",\n  \"mobile\": \"+919876543210\",\n  \"password\": \"Password1\",\n  \"address\": \"Pune, Maharashtra\"\n}"
+        }
+      }
+    },
+    {
+      "name": "03. Auth - Login (Saves JWT)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/api/v1/auth/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"email\": \"aarav.postman@veriqo.edu\",\n  \"password\": \"Password1\",\n  \"remember_me\": true\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test('Login 200', () => pm.response.to.have.status(200));",
+              "const json = pm.response.json();",
+              "pm.collectionVariables.set('jwtToken', json.data.access_token);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "04. Auth - Me (Protected)",
+      "request": {
+        "method": "GET",
+        "header": [{ "key": "Authorization", "value": "Bearer {{jwtToken}}" }],
+        "url": "{{baseUrl}}/api/v1/auth/me"
+      }
+    },
+    {
+      "name": "05. Categories & Aspects",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/categories"
+      }
+    },
+    {
+      "name": "06. Products Catalogue (Skincare)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/products?category=skincare&page=1&per_page=20"
+      }
+    },
+    {
+      "name": "07. Product Details (sk_01)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/products/sk_01"
+      }
+    },
+    {
+      "name": "08. Product Reviews (sk_01)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/products/sk_01/reviews"
+      }
+    },
+    {
+      "name": "09. Product Analysis (sk_01)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analysis/products/sk_01"
+      }
+    },
+    {
+      "name": "10. Product Analysis Insufficient Evidence (hp_05)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/analysis/products/hp_05"
+      }
+    },
+    {
+      "name": "11. Preferences - Update Skincare Weights",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{jwtToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/v1/preferences",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"category\": \"skincare\",\n  \"weights\": {\n    \"texture\": 30,\n    \"absorption\": 25,\n    \"hydration\": 25,\n    \"fragrance\": 10,\n    \"value_for_money\": 10\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "12. Saved Products - Add sk_01",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{jwtToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/v1/saved-products",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product_id\": \"sk_01\"\n}"
+        }
+      }
+    },
+    {
+      "name": "13. Recommendations - Sunscreens Under 500",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{jwtToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/v1/recommendations",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"category\": \"skincare\",\n  \"sub_type\": \"sunscreen\",\n  \"max_price\": 500,\n  \"weights\": {\n    \"texture\": 40,\n    \"white_cast\": 40,\n    \"greasiness\": 20\n  }\n}"
+        }
+      }
+    },
+    {
+      "name": "14. Compare Two Sunscreens",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{jwtToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/v1/comparisons",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"product_ids\": [\"sk_01\", \"sk_05\"],\n  \"save_history\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "15. Grounded Assistant - White Cast Query",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer {{jwtToken}}" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "url": "{{baseUrl}}/api/v1/assistant",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"query\": \"Which sunscreen has less reported white cast?\"\n}"
+        }
+      }
+    },
+    {
+      "name": "16. Negative Test - Unavailable Product 404",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v1/products/nonexistent_99"
+      }
+    }
+  ]
+}

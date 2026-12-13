@@ -1,0 +1,960 @@
+[
+  {
+    "id": "sp_01",
+    "name": "Apple iPhone 15",
+    "brand": "Apple",
+    "category": "smartphones",
+    "image": "assets/images/products/iphone_15.png",
+    "imageGallery": [
+      "assets/images/products/iphone_15.png",
+      "assets/images/products/iphone_15_side.png",
+      "assets/images/products/iphone_15_cam.png"
+    ],
+    "price": 72900,
+    "rating": 4.6,
+    "reviewCount": 184,
+    "reviewCoverage": 0.91,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Compact flagship smartphone noted in demonstration reviews for consistent camera colour science and aluminium build quality, balanced against a 60 Hz display and higher entry price.",
+    "specifications": {
+      "Display": "6.1-inch Super Retina XDR OLED (60 Hz)",
+      "Processor": "Apple A16 Bionic",
+      "Rear Camera": "48 MP Main + 12 MP Ultra Wide",
+      "Battery": "All-day class (USB-C)",
+      "Storage": "128 GB",
+      "OS": "iOS"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "camera", "aspectLabel": "Camera", "positiveCount": 142, "neutralCount": 18, "negativeCount": 10},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 96, "neutralCount": 36, "negativeCount": 28},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 102, "neutralCount": 34, "negativeCount": 24},
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 138, "neutralCount": 16, "negativeCount": 8},
+      {"aspectKey": "design", "aspectLabel": "Design", "positiveCount": 124, "neutralCount": 20, "negativeCount": 9},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 131, "neutralCount": 14, "negativeCount": 7},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 48, "neutralCount": 42, "negativeCount": 68}
+    ],
+    "strengths": [
+      "Consistent daylight photography and smooth video stabilisation",
+      "Fast everyday performance with sturdy colour-infused glass",
+      "Comfortable compact one-handed size"
+    ],
+    "weaknesses": [
+      "60 Hz refresh rate trails similarly priced Android rivals",
+      "Slower wired charging speeds",
+      "Higher cost per gigabyte of storage"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sp01_1", "aspectKey": "camera", "sentimentLabel": "Positive", "excerpt": "Natural skin tones and reliable indoor video capture.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-02-14"},
+      {"reviewId": "demo_sp01_2", "aspectKey": "display", "sentimentLabel": "Negative", "excerpt": "Screen looks sharp, though 60 Hz scrolling is noticeable next to 120 Hz phones.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-02-19"}
+    ]
+  },
+  {
+    "id": "sp_02",
+    "name": "Samsung Galaxy S24",
+    "brand": "Samsung",
+    "category": "smartphones",
+    "image": "assets/images/products/galaxy_s24.png",
+    "imageGallery": [
+      "assets/images/products/galaxy_s24.png",
+      "assets/images/products/galaxy_s24_back.png"
+    ],
+    "price": 74999,
+    "rating": 4.5,
+    "reviewCount": 162,
+    "reviewCoverage": 0.88,
+    "isFeatured": true,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Compact Android flagship featuring a bright 120 Hz LTPO AMOLED display and triple rear cameras, with moderate battery endurance under heavy 5G usage.",
+    "specifications": {
+      "Display": "6.2-inch Dynamic AMOLED 2X, 120 Hz",
+      "Processor": "Exynos 2400",
+      "Rear Camera": "50 MP Wide + 10 MP 3x Telephoto + 12 MP Ultra Wide",
+      "Battery": "4000 mAh class",
+      "Storage": "128 GB / 256 GB",
+      "OS": "Android (One UI)"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "camera", "aspectLabel": "Camera", "positiveCount": 112, "neutralCount": 26, "negativeCount": 14},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 74, "neutralCount": 38, "negativeCount": 34},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 138, "neutralCount": 12, "negativeCount": 6},
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 104, "neutralCount": 30, "negativeCount": 18},
+      {"aspectKey": "design", "aspectLabel": "Design", "positiveCount": 126, "neutralCount": 16, "negativeCount": 8},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 120, "neutralCount": 18, "negativeCount": 9},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 64, "neutralCount": 38, "negativeCount": 42}
+    ],
+    "strengths": [
+      "Very bright 120 Hz AMOLED panel with slim uniform bezels",
+      "Versatile 3x optical telephoto lens",
+      "Compact matte Armor Aluminum chassis"
+    ],
+    "weaknesses": [
+      "4000 mAh battery depletes quicker during extended 5G/camera days",
+      "25 W charging speed is modest",
+      "Noticeable warmth under prolonged gaming"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sp02_1", "aspectKey": "display", "sentimentLabel": "Positive", "excerpt": "Sunlight legibility and 120 Hz fluidity feel effortless.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-02"},
+      {"reviewId": "demo_sp02_2", "aspectKey": "battery", "sentimentLabel": "Negative", "excerpt": "Heavy navigation and photography require an evening top-up.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-05"}
+    ]
+  },
+  {
+    "id": "sp_03",
+    "name": "Google Pixel 8",
+    "brand": "Google",
+    "category": "smartphones",
+    "image": "assets/images/products/pixel_8.png",
+    "imageGallery": [
+      "assets/images/products/pixel_8.png",
+      "assets/images/products/pixel_8_bar.png"
+    ],
+    "price": 62999,
+    "rating": 4.4,
+    "reviewCount": 148,
+    "reviewCoverage": 0.85,
+    "isFeatured": false,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Photography-centric smartphone offering clean Pixel software and strong computational HDR, with mixed thermal and battery efficiency notes.",
+    "specifications": {
+      "Display": "6.2-inch Actua OLED, 120 Hz",
+      "Processor": "Google Tensor G3",
+      "Rear Camera": "50 MP Octa PD + 12 MP Ultra Wide",
+      "Battery": "4575 mAh class",
+      "Storage": "128 GB / 256 GB",
+      "OS": "Android (Pixel UI)"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "camera", "aspectLabel": "Camera", "positiveCount": 132, "neutralCount": 10, "negativeCount": 6},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 68, "neutralCount": 35, "negativeCount": 33},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 110, "neutralCount": 20, "negativeCount": 10},
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 76, "neutralCount": 36, "negativeCount": 26},
+      {"aspectKey": "design", "aspectLabel": "Design", "positiveCount": 108, "neutralCount": 22, "negativeCount": 8},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 102, "neutralCount": 24, "negativeCount": 10},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 82, "neutralCount": 30, "negativeCount": 26}
+    ],
+    "strengths": [
+      "Standout point-and-shoot still photography and night mode",
+      "Bloatware-free Android interface",
+      "Bright 120 Hz Actua OLED display"
+    ],
+    "weaknesses": [
+      "Tensor G3 warms up during sustained 5G or gaming sessions",
+      "Battery endurance is average on mobile data",
+      "Lacks a dedicated optical telephoto camera"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sp03_1", "aspectKey": "camera", "sentimentLabel": "Positive", "excerpt": "Low-light portraits keep crisp detail without harsh noise.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-02-22"}
+    ]
+  },
+  {
+    "id": "sp_04",
+    "name": "OnePlus 12",
+    "brand": "OnePlus",
+    "category": "smartphones",
+    "image": "assets/images/products/oneplus_12.png",
+    "imageGallery": [
+      "assets/images/products/oneplus_12.png",
+      "assets/images/products/oneplus_12_emerald.png"
+    ],
+    "price": 64999,
+    "rating": 4.6,
+    "reviewCount": 175,
+    "reviewCoverage": 0.89,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "High-endurance performance flagship praised in demo reviews for 5400 mAh battery life, 100 W charging and Snapdragon speed, though its size is bulky.",
+    "specifications": {
+      "Display": "6.82-inch LTPO AMOLED, 120 Hz",
+      "Processor": "Snapdragon 8 Gen 3",
+      "Rear Camera": "50 MP Main + 64 MP Periscope + 48 MP Ultra Wide",
+      "Battery": "5400 mAh + 100 W wired charging",
+      "Storage": "256 GB",
+      "OS": "OxygenOS (Android)"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "camera", "aspectLabel": "Camera", "positiveCount": 118, "neutralCount": 28, "negativeCount": 15},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 150, "neutralCount": 14, "negativeCount": 6},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 136, "neutralCount": 18, "negativeCount": 8},
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 152, "neutralCount": 12, "negativeCount": 5},
+      {"aspectKey": "design", "aspectLabel": "Design", "positiveCount": 96, "neutralCount": 36, "negativeCount": 24},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 124, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 128, "neutralCount": 24, "negativeCount": 12}
+    ],
+    "strengths": [
+      "Exceptional 5400 mAh battery endurance with rapid charging",
+      "Top-tier Snapdragon 8 Gen 3 performance and cooling",
+      "Strong value with 256 GB base storage"
+    ],
+    "weaknesses": [
+      "Large and heavy 6.82-inch body",
+      "Curved screen edges may bother flat-screen fans",
+      "Video dynamic range trails top camera flagships"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sp04_1", "aspectKey": "battery", "sentimentLabel": "Positive", "excerpt": "Full heavy day easily finishes with 30% remaining.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-08"}
+    ]
+  },
+  {
+    "id": "sp_05",
+    "name": "Xiaomi 14",
+    "brand": "Xiaomi",
+    "category": "smartphones",
+    "image": "assets/images/products/xiaomi_14.png",
+    "imageGallery": [
+      "assets/images/products/xiaomi_14.png"
+    ],
+    "price": 69999,
+    "rating": 4.5,
+    "reviewCount": 132,
+    "reviewCoverage": 0.82,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Compact 6.36-inch flagship combining triple 50 MP cameras and Snapdragon 8 Gen 3 speed, with minor software bloat feedback.",
+    "specifications": {
+      "Display": "6.36-inch LTPO AMOLED, 120 Hz",
+      "Processor": "Snapdragon 8 Gen 3",
+      "Rear Camera": "50 MP Main + 50 MP Telephoto + 50 MP Ultra Wide",
+      "Battery": "4610 mAh + 90 W wired charging",
+      "Storage": "512 GB",
+      "OS": "HyperOS (Android)"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "camera", "aspectLabel": "Camera", "positiveCount": 108, "neutralCount": 14, "negativeCount": 8},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 88, "neutralCount": 24, "negativeCount": 14},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 106, "neutralCount": 14, "negativeCount": 6},
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 112, "neutralCount": 12, "negativeCount": 6},
+      {"aspectKey": "design", "aspectLabel": "Design", "positiveCount": 98, "neutralCount": 18, "negativeCount": 10},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 100, "neutralCount": 16, "negativeCount": 8},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 76, "neutralCount": 26, "negativeCount": 22}
+    ],
+    "strengths": [
+      "Versatile 50 MP triple-lens system with close-focus telephoto",
+      "Pocket-friendly size with flagship silicon",
+      "Generous 512 GB storage in demo config"
+    ],
+    "weaknesses": [
+      "HyperOS includes preloaded suggestions to disable",
+      "Glossy side rails pick up smudges",
+      "Battery capacity is smaller than oversized peers"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sp05_1", "aspectKey": "camera", "sentimentLabel": "Positive", "excerpt": "Telemacro portraits look remarkably sharp.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-14"}
+    ]
+  },
+
+  {
+    "id": "hp_01",
+    "name": "Sony WH-1000XM5",
+    "brand": "Sony",
+    "category": "headphones",
+    "image": "assets/images/products/sony_wh1000xm5.png",
+    "imageGallery": [
+      "assets/images/products/sony_wh1000xm5.png",
+      "assets/images/products/sony_wh1000xm5_case.png"
+    ],
+    "price": 29990,
+    "rating": 4.7,
+    "reviewCount": 210,
+    "reviewCoverage": 0.93,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Flagship ANC wireless headphones recognised in demo reviews for strong noise isolation, clear calls and multipoint stability, though non-folding hinges take more bag space.",
+    "specifications": {
+      "Driver": "30 mm dynamic driver",
+      "ANC": "8-mic Auto NC Optimizer",
+      "Battery": "Up to 30 hours (ANC on)",
+      "Bluetooth": "Bluetooth 5.2 (LDAC, AAC)",
+      "Weight": "250 g",
+      "Foldable": "Swivel flat (non-folding)"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "sound_quality", "aspectLabel": "Sound Quality", "positiveCount": 162, "neutralCount": 28, "negativeCount": 12},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 148, "neutralCount": 34, "negativeCount": 20},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 168, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 154, "neutralCount": 26, "negativeCount": 14},
+      {"aspectKey": "noise_cancellation", "aspectLabel": "Noise Cancellation", "positiveCount": 188, "neutralCount": 14, "negativeCount": 6},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 120, "neutralCount": 48, "negativeCount": 30},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 98, "neutralCount": 56, "negativeCount": 44}
+    ],
+    "strengths": [
+      "Top-class active noise cancellation for travel and study",
+      "Reliable two-device multipoint and crisp call mics",
+      "Lightweight 250 g clamping comfort"
+    ],
+    "weaknesses": [
+      "Ear cups do not fold inward for compact packing",
+      "Stock bass tuning benefits from app EQ adjustment",
+      "All-plastic hinge feels less sturdy than metal rivals"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_hp01_1", "aspectKey": "noise_cancellation", "sentimentLabel": "Positive", "excerpt": "Airplane hum and office chatter fade quickly once ANC activates.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-02-11"}
+    ]
+  },
+  {
+    "id": "hp_02",
+    "name": "Bose QuietComfort Ultra",
+    "brand": "Bose",
+    "category": "headphones",
+    "image": "assets/images/products/bose_qc_ultra.png",
+    "imageGallery": [
+      "assets/images/products/bose_qc_ultra.png"
+    ],
+    "price": 34900,
+    "rating": 4.6,
+    "reviewCount": 156,
+    "reviewCoverage": 0.87,
+    "isFeatured": true,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Comfort-first flagship ANC headphones with foldable hinges and deep ear cushions, trading off 24-hour battery endurance and premium pricing.",
+    "specifications": {
+      "Driver": "Custom acoustic transducer",
+      "ANC": "CustomTune Active Noise Cancellation",
+      "Battery": "Up to 24 hours",
+      "Bluetooth": "Bluetooth 5.3 (aptX Adaptive)",
+      "Weight": "250 g",
+      "Foldable": "Yes, compact fold"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "sound_quality", "aspectLabel": "Sound Quality", "positiveCount": 126, "neutralCount": 20, "negativeCount": 8},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 142, "neutralCount": 8, "negativeCount": 4},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 86, "neutralCount": 38, "negativeCount": 28},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 102, "neutralCount": 30, "negativeCount": 20},
+      {"aspectKey": "noise_cancellation", "aspectLabel": "Noise Cancellation", "positiveCount": 144, "neutralCount": 8, "negativeCount": 4},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 122, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 62, "neutralCount": 42, "negativeCount": 48}
+    ],
+    "strengths": [
+      "Plush ear cushions ideal for long flights",
+      "Compact folding hinge with hard travel case",
+      "Excellent noise cancellation performance"
+    ],
+    "weaknesses": [
+      "24-hour battery life is shorter than competitors",
+      "Premium price tier",
+      "Capacitive volume strip takes practice"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_hp02_1", "aspectKey": "comfort", "sentimentLabel": "Positive", "excerpt": "Soft cushions remain comfortable over a 6-hour train trip.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-01"}
+    ]
+  },
+  {
+    "id": "hp_03",
+    "name": "JBL Tune 760NC",
+    "brand": "JBL",
+    "category": "headphones",
+    "image": "assets/images/products/jbl_tune_760nc.png",
+    "imageGallery": [
+      "assets/images/products/jbl_tune_760nc.png"
+    ],
+    "price": 5499,
+    "rating": 4.2,
+    "reviewCount": 135,
+    "reviewCoverage": 0.76,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Budget over-ear ANC headphones delivering long battery life and multipoint pairing at an accessible price, with snugger ear cups.",
+    "specifications": {
+      "Driver": "40 mm dynamic driver",
+      "ANC": "Active Noise Cancelling",
+      "Battery": "Up to 35 hours (ANC on)",
+      "Bluetooth": "Bluetooth 5.0 (multipoint)",
+      "Weight": "220 g",
+      "Foldable": "Yes"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "sound_quality", "aspectLabel": "Sound Quality", "positiveCount": 84, "neutralCount": 32, "negativeCount": 16},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 64, "neutralCount": 38, "negativeCount": 30},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 108, "neutralCount": 18, "negativeCount": 6},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 82, "neutralCount": 30, "negativeCount": 18},
+      {"aspectKey": "noise_cancellation", "aspectLabel": "Noise Cancellation", "positiveCount": 58, "neutralCount": 44, "negativeCount": 28},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 70, "neutralCount": 40, "negativeCount": 22},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 112, "neutralCount": 14, "negativeCount": 6}
+    ],
+    "strengths": [
+      "Strong value under ₹6,000 with folding portability",
+      "Long battery endurance with multipoint Bluetooth",
+      "Punchy bass profile"
+    ],
+    "weaknesses": [
+      "Smaller ear cups can feel tight on larger ears",
+      "ANC mainly reduces steady low-frequency hum",
+      "No companion EQ app"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_hp03_1", "aspectKey": "price", "sentimentLabel": "Positive", "excerpt": "Great student commuter pick with multipoint under ₹6k.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-09"}
+    ]
+  },
+  {
+    "id": "hp_04",
+    "name": "Sennheiser Momentum 4 Wireless",
+    "brand": "Sennheiser",
+    "category": "headphones",
+    "image": "assets/images/products/sennheiser_momentum_4.png",
+    "imageGallery": [
+      "assets/images/products/sennheiser_momentum_4.png"
+    ],
+    "price": 26990,
+    "rating": 4.6,
+    "reviewCount": 152,
+    "reviewCoverage": 0.86,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Music-lover wireless headphones noted for detailed soundstage and 60-hour battery life, with slightly milder ANC than Sony or Bose.",
+    "specifications": {
+      "Driver": "42 mm dynamic transducer",
+      "ANC": "Adaptive Noise Cancellation",
+      "Battery": "Up to 60 hours (ANC on)",
+      "Bluetooth": "Bluetooth 5.2 (aptX Adaptive)",
+      "Weight": "293 g",
+      "Foldable": "Swivel flat"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "sound_quality", "aspectLabel": "Sound Quality", "positiveCount": 142, "neutralCount": 8, "negativeCount": 2},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 118, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 146, "neutralCount": 4, "negativeCount": 2},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 108, "neutralCount": 26, "negativeCount": 14},
+      {"aspectKey": "noise_cancellation", "aspectLabel": "Noise Cancellation", "positiveCount": 104, "neutralCount": 32, "negativeCount": 14},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 112, "neutralCount": 26, "negativeCount": 10},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 114, "neutralCount": 24, "negativeCount": 12}
+    ],
+    "strengths": [
+      "Crisp instrument separation and balanced clarity",
+      "60-hour class-leading battery life",
+      "Competitive pricing relative to top ANC flagships"
+    ],
+    "weaknesses": [
+      "ANC is solid rather than absolute class-leading",
+      "Sensitive right-cup touch controls",
+      "Neutral aesthetic lacks folding hinge"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_hp04_1", "aspectKey": "sound_quality", "sentimentLabel": "Positive", "excerpt": "Detailed mids and clean sub-bass outshine typical ANC cans.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-04"}
+    ]
+  },
+  {
+    "id": "hp_05",
+    "name": "boAt Rockerz 551ANC",
+    "brand": "boAt",
+    "category": "headphones",
+    "image": "assets/images/products/boat_rockerz_551anc.png",
+    "imageGallery": [
+      "assets/images/products/boat_rockerz_551anc.png"
+    ],
+    "price": 2999,
+    "rating": 4.1,
+    "reviewCount": 48,
+    "reviewCoverage": 0.34,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Entry-level hybrid ANC wireless headphones with fast ASAP charging and long non-ANC playback; limited demo coverage triggers the insufficient-evidence research safeguard.",
+    "specifications": {
+      "Driver": "40 mm dynamic driver",
+      "ANC": "Hybrid ANC (up to 35 dB claimed)",
+      "Battery": "Up to 70 hours (ANC on) / 100 hours (off)",
+      "Bluetooth": "Bluetooth 5.2",
+      "Weight": "240 g",
+      "Charging": "USB-C ASAP Charge"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "sound_quality", "aspectLabel": "Sound Quality", "positiveCount": 26, "neutralCount": 12, "negativeCount": 8},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 24, "neutralCount": 14, "negativeCount": 8},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 38, "neutralCount": 6, "negativeCount": 2},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 28, "neutralCount": 12, "negativeCount": 6},
+      {"aspectKey": "noise_cancellation", "aspectLabel": "Noise Cancellation", "positiveCount": 18, "neutralCount": 16, "negativeCount": 12},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 20, "neutralCount": 16, "negativeCount": 10},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 36, "neutralCount": 8, "negativeCount": 4}
+    ],
+    "strengths": [
+      "Very affordable ANC entry point with long battery",
+      "Quick 10-minute top-up convenience"
+    ],
+    "weaknesses": [
+      "Plastic creaks and basic noise cancellation depth",
+      "Low demo review coverage (34%) triggers insufficient-evidence warning"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_hp05_1", "aspectKey": "battery", "sentimentLabel": "Positive", "excerpt": "Battery easily runs through a full week of campus commutes.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-21"}
+    ]
+  },
+
+  {
+    "id": "sw_01",
+    "name": "Noise ColorFit Pro 5",
+    "brand": "Noise",
+    "category": "smartwatches",
+    "image": "assets/images/products/noise_colorfit_pro_5.png",
+    "imageGallery": [
+      "assets/images/products/noise_colorfit_pro_5.png"
+    ],
+    "price": 3999,
+    "rating": 4.3,
+    "reviewCount": 128,
+    "reviewCoverage": 0.78,
+    "isFeatured": false,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Budget AMOLED smartwatch with functional rotating crown and Bluetooth calling, offering reliable battery life with occasional app sync quirks.",
+    "specifications": {
+      "Display": "1.85-inch AMOLED, 600 nits",
+      "Battery": "Up to 7 days typical",
+      "Connectivity": "Bluetooth 5.3 + BT Calling",
+      "Sensors": "Heart rate, SpO2, Sleep tracking",
+      "Water Resistance": "IP68",
+      "Navigation": "Functional rotating crown"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 98, "neutralCount": 18, "negativeCount": 8},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 90, "neutralCount": 22, "negativeCount": 12},
+      {"aspectKey": "fitness_tracking", "aspectLabel": "Fitness Tracking", "positiveCount": 68, "neutralCount": 34, "negativeCount": 20},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 92, "neutralCount": 20, "negativeCount": 10},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 74, "neutralCount": 28, "negativeCount": 20},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 82, "neutralCount": 28, "negativeCount": 12},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 104, "neutralCount": 14, "negativeCount": 6}
+    ],
+    "strengths": [
+      "Sharp 1.85-inch AMOLED screen with responsive crown",
+      "Great budget value and multi-day battery"
+    ],
+    "weaknesses": [
+      "Step and sleep metrics are best treated as directional estimates",
+      "No built-in GPS; Bluetooth reconnects occasionally lag"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sw01_1", "aspectKey": "display", "sentimentLabel": "Positive", "excerpt": "AMOLED watch faces stay vivid and the crown scrolls smoothly.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-10"}
+    ]
+  },
+  {
+    "id": "sw_02",
+    "name": "boAt Wave Sigma",
+    "brand": "boAt",
+    "category": "smartwatches",
+    "image": "assets/images/products/boat_wave_sigma.png",
+    "imageGallery": [
+      "assets/images/products/boat_wave_sigma.png"
+    ],
+    "price": 1499,
+    "rating": 4.0,
+    "reviewCount": 112,
+    "reviewCoverage": 0.72,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Ultra-affordable large-screen smartwatch with Bluetooth calling and basic fitness alerts, trading off LCD outdoor brightness and sensor precision.",
+    "specifications": {
+      "Display": "2.01-inch HD Display",
+      "Battery": "Up to 5 days (2 days with BT calling)",
+      "Connectivity": "Bluetooth Calling",
+      "Sensors": "Heart rate, SpO2",
+      "Water Resistance": "IP67",
+      "Weight": "Lightweight polycarbonate case"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 62, "neutralCount": 28, "negativeCount": 20},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 64, "neutralCount": 26, "negativeCount": 18},
+      {"aspectKey": "fitness_tracking", "aspectLabel": "Fitness Tracking", "positiveCount": 46, "neutralCount": 36, "negativeCount": 26},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 78, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 60, "neutralCount": 28, "negativeCount": 20},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 52, "neutralCount": 34, "negativeCount": 22},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 96, "neutralCount": 10, "negativeCount": 4}
+    ],
+    "strengths": [
+      "Very low entry price for basic notifications and calls",
+      "Large readable 2.01-inch display indoors"
+    ],
+    "weaknesses": [
+      "TFT/HD panel washes out under direct sunlight",
+      "Plastic frame and approximate workout tracking"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sw02_1", "aspectKey": "price", "sentimentLabel": "Positive", "excerpt": "Solid starter watch for call alerts at ₹1,499.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-12"}
+    ]
+  },
+  {
+    "id": "sw_03",
+    "name": "Fastrack Revoltt FS1",
+    "brand": "Fastrack",
+    "category": "smartwatches",
+    "image": "assets/images/products/fastrack_revoltt_fs1.png",
+    "imageGallery": [
+      "assets/images/products/fastrack_revoltt_fs1.png"
+    ],
+    "price": 2495,
+    "rating": 4.2,
+    "reviewCount": 119,
+    "reviewCoverage": 0.75,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Youth-oriented everyday smartwatch featuring NitroFast charging and Bluetooth calling, with basic fitness tracking granularity.",
+    "specifications": {
+      "Display": "1.83-inch UltraVU Display",
+      "Battery": "Up to 7 days + NitroFast charge",
+      "Connectivity": "SingleSync BT Calling",
+      "Sensors": "24x7 HR, SpO2, Stress",
+      "Water Resistance": "IP68",
+      "Sports Modes": "110+ modes"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 76, "neutralCount": 24, "negativeCount": 14},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 84, "neutralCount": 20, "negativeCount": 10},
+      {"aspectKey": "fitness_tracking", "aspectLabel": "Fitness Tracking", "positiveCount": 62, "neutralCount": 32, "negativeCount": 20},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 86, "neutralCount": 20, "negativeCount": 8},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 74, "neutralCount": 24, "negativeCount": 16},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 78, "neutralCount": 24, "negativeCount": 12},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 92, "neutralCount": 16, "negativeCount": 6}
+    ],
+    "strengths": [
+      "Reliable Titan/Fastrack build finish and fast top-up charging",
+      "Lightweight silicone strap for daily college wear"
+    ],
+    "weaknesses": [
+      "No AMOLED panel or always-on mode",
+      "No integrated GPS chip"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sw03_1", "aspectKey": "battery", "sentimentLabel": "Positive", "excerpt": "Quick 10-minute charge easily covers another full day.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-15"}
+    ]
+  },
+  {
+    "id": "sw_04",
+    "name": "Samsung Galaxy Watch6",
+    "brand": "Samsung",
+    "category": "smartwatches",
+    "image": "assets/images/products/galaxy_watch6.png",
+    "imageGallery": [
+      "assets/images/products/galaxy_watch6.png"
+    ],
+    "price": 24999,
+    "rating": 4.5,
+    "reviewCount": 154,
+    "reviewCoverage": 0.87,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Full Wear OS smartwatch with sapphire crystal AMOLED display, GPS and body composition sensors, trading off daily charging needs.",
+    "specifications": {
+      "Display": "1.5-inch Sapphire Crystal Super AMOLED",
+      "Battery": "Up to 40 hours",
+      "Connectivity": "Wi-Fi, Bluetooth 5.3, NFC, GPS",
+      "Sensors": "BIA Body Composition, HR, Sleep Coaching",
+      "Water Resistance": "5ATM + IP68",
+      "OS": "Wear OS Powered by Samsung"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 138, "neutralCount": 10, "negativeCount": 4},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 62, "neutralCount": 42, "negativeCount": 46},
+      {"aspectKey": "fitness_tracking", "aspectLabel": "Fitness Tracking", "positiveCount": 122, "neutralCount": 20, "negativeCount": 8},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 124, "neutralCount": 18, "negativeCount": 8},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 130, "neutralCount": 14, "negativeCount": 6},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 136, "neutralCount": 12, "negativeCount": 4},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 72, "neutralCount": 40, "negativeCount": 36}
+    ],
+    "strengths": [
+      "Gorgeous sapphire AMOLED screen and true Wear OS apps",
+      "Accurate GPS runs and detailed sleep/body metrics",
+      "Smooth ecosystem pairing with Android phones"
+    ],
+    "weaknesses": [
+      "Requires charging almost every 1.5 days",
+      "Not compatible with iOS",
+      "Higher flagship wearable price"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sw04_1", "aspectKey": "display", "sentimentLabel": "Positive", "excerpt": "Sapphire glass and super-bright AMOLED look crisp outdoors.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-06"}
+    ]
+  },
+  {
+    "id": "sw_05",
+    "name": "Amazfit GTR 4",
+    "brand": "Amazfit",
+    "category": "smartwatches",
+    "image": "assets/images/products/amazfit_gtr_4.png",
+    "imageGallery": [
+      "assets/images/products/amazfit_gtr_4.png"
+    ],
+    "price": 16999,
+    "rating": 4.5,
+    "reviewCount": 138,
+    "reviewCoverage": 0.83,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Classic round fitness watch combining dual-band GPS accuracy and up to 14-day battery endurance, with fewer third-party apps than Wear OS.",
+    "specifications": {
+      "Display": "1.43-inch AMOLED",
+      "Battery": "Up to 14 days typical",
+      "Connectivity": "Dual-band GPS, Bluetooth 5.0, Wi-Fi",
+      "Sensors": "BioTracker 4.0 PPG, Altimeter",
+      "Water Resistance": "5ATM",
+      "OS": "Zepp OS"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 112, "neutralCount": 16, "negativeCount": 6},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 126, "neutralCount": 8, "negativeCount": 2},
+      {"aspectKey": "fitness_tracking", "aspectLabel": "Fitness Tracking", "positiveCount": 114, "neutralCount": 16, "negativeCount": 6},
+      {"aspectKey": "comfort", "aspectLabel": "Comfort", "positiveCount": 110, "neutralCount": 18, "negativeCount": 6},
+      {"aspectKey": "connectivity", "aspectLabel": "Connectivity", "positiveCount": 100, "neutralCount": 24, "negativeCount": 10},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 112, "neutralCount": 18, "negativeCount": 6},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 98, "neutralCount": 24, "negativeCount": 12}
+    ],
+    "strengths": [
+      "Two-week battery life even with regular workout tracking",
+      "Reliable dual-band GPS route mapping",
+      "Classic metallic round watch design"
+    ],
+    "weaknesses": [
+      "Smaller app store than Wear OS",
+      "Limited notification reply flexibility"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_sw05_1", "aspectKey": "battery", "sentimentLabel": "Positive", "excerpt": "Lasts nearly two weeks between charges with daily runs.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-17"}
+    ]
+  },
+
+  {
+    "id": "lp_01",
+    "name": "Dell Inspiron 15",
+    "brand": "Dell",
+    "category": "laptops",
+    "image": "assets/images/products/dell_inspiron_15.png",
+    "imageGallery": [
+      "assets/images/products/dell_inspiron_15.png",
+      "assets/images/products/dell_inspiron_15_open.png"
+    ],
+    "price": 54990,
+    "rating": 4.3,
+    "reviewCount": 146,
+    "reviewCoverage": 0.81,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Dependable everyday 15.6-inch student and office laptop with comfortable keyboard and upgradeable RAM, though screen brightness and battery are modest.",
+    "specifications": {
+      "Display": "15.6-inch FHD 120 Hz WVA",
+      "Processor": "Intel Core i5 (13th Gen)",
+      "Memory & Storage": "16 GB RAM / 512 GB NVMe SSD",
+      "Battery": "41 Whr / ~6 hours class",
+      "Weight": "1.65 kg",
+      "OS": "Windows 11 Home"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 106, "neutralCount": 24, "negativeCount": 12},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 74, "neutralCount": 40, "negativeCount": 28},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 68, "neutralCount": 42, "negativeCount": 32},
+      {"aspectKey": "keyboard_trackpad", "aspectLabel": "Keyboard & Trackpad", "positiveCount": 110, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "thermals", "aspectLabel": "Thermals", "positiveCount": 90, "neutralCount": 34, "negativeCount": 18},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 94, "neutralCount": 32, "negativeCount": 16},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 96, "neutralCount": 28, "negativeCount": 18}
+    ],
+    "strengths": [
+      "Comfortable full-size keyboard with numpad for coding & Excel",
+      "Smooth 120 Hz screen for general productivity",
+      "Reliable nationwide Dell service support"
+    ],
+    "weaknesses": [
+      "Average 250-nit screen brightness near windows",
+      "Battery life averages 5–6 hours off charger",
+      "Plastic lid flexes slightly"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_lp01_1", "aspectKey": "keyboard_trackpad", "sentimentLabel": "Positive", "excerpt": "Typing long assignments feels crisp with good key travel.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-03"}
+    ]
+  },
+  {
+    "id": "lp_02",
+    "name": "HP Pavilion 15",
+    "brand": "HP",
+    "category": "laptops",
+    "image": "assets/images/products/hp_pavilion_15.png",
+    "imageGallery": [
+      "assets/images/products/hp_pavilion_15.png"
+    ],
+    "price": 59990,
+    "rating": 4.4,
+    "reviewCount": 158,
+    "reviewCoverage": 0.84,
+    "isFeatured": true,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Balanced thin-and-light 15.6-inch laptop with B&O tuned speakers and clean aluminium top cover, with average webcam and fan noise under load.",
+    "specifications": {
+      "Display": "15.6-inch FHD IPS Anti-Glare",
+      "Processor": "AMD Ryzen 5 / Core i5 class",
+      "Memory & Storage": "16 GB RAM / 512 GB SSD",
+      "Battery": "41 Whr + HP Fast Charge",
+      "Weight": "1.75 kg",
+      "OS": "Windows 11 Home"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 118, "neutralCount": 24, "negativeCount": 12},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 96, "neutralCount": 36, "negativeCount": 22},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 88, "neutralCount": 38, "negativeCount": 28},
+      {"aspectKey": "keyboard_trackpad", "aspectLabel": "Keyboard & Trackpad", "positiveCount": 114, "neutralCount": 28, "negativeCount": 12},
+      {"aspectKey": "thermals", "aspectLabel": "Thermals", "positiveCount": 92, "neutralCount": 36, "negativeCount": 24},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 116, "neutralCount": 26, "negativeCount": 12},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 98, "neutralCount": 32, "negativeCount": 24}
+    ],
+    "strengths": [
+      "Clean metallic lid finish and backlit keyboard",
+      "Responsive everyday multitasking with 16 GB RAM",
+      "Fast 50% top-up in around 45 minutes"
+    ],
+    "weaknesses": [
+      "60 Hz display lacks wide colour gamut for pro photo editing",
+      "Fans become audible during heavy builds or rendering"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_lp02_1", "aspectKey": "build_quality", "sentimentLabel": "Positive", "excerpt": "Sleek silver chassis feels sturdy in a college backpack.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-07"}
+    ]
+  },
+  {
+    "id": "lp_03",
+    "name": "ASUS Vivobook 16",
+    "brand": "ASUS",
+    "category": "laptops",
+    "image": "assets/images/products/asus_vivobook_16.png",
+    "imageGallery": [
+      "assets/images/products/asus_vivobook_16.png"
+    ],
+    "price": 56990,
+    "rating": 4.5,
+    "reviewCount": 149,
+    "reviewCoverage": 0.85,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Tall 16:10 productivity laptop praised for extra vertical workspace, 180-degree hinge and strong CPU value, with average speaker volume.",
+    "specifications": {
+      "Display": "16-inch FHD+ (1920x1200) 16:10 IPS",
+      "Processor": "Intel Core i5 H-Series",
+      "Memory & Storage": "16 GB RAM / 512 GB SSD",
+      "Battery": "42 Whr",
+      "Weight": "1.88 kg",
+      "OS": "Windows 11 Home"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 124, "neutralCount": 16, "negativeCount": 6},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 116, "neutralCount": 20, "negativeCount": 10},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 76, "neutralCount": 42, "negativeCount": 28},
+      {"aspectKey": "keyboard_trackpad", "aspectLabel": "Keyboard & Trackpad", "positiveCount": 116, "neutralCount": 20, "negativeCount": 10},
+      {"aspectKey": "thermals", "aspectLabel": "Thermals", "positiveCount": 98, "neutralCount": 32, "negativeCount": 16},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 104, "neutralCount": 28, "negativeCount": 14},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 118, "neutralCount": 20, "negativeCount": 8}
+    ],
+    "strengths": [
+      "Roomy 16:10 screen great for IDEs, split windows and documents",
+      "Punchy H-series processor at mid-range pricing",
+      "Large smooth trackpad and 180-degree lay-flat hinge"
+    ],
+    "weaknesses": [
+      "H-series chip trims battery runtime to ~5 hours",
+      "Down-firing speakers are quiet in noisy rooms"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_lp03_1", "aspectKey": "display", "sentimentLabel": "Positive", "excerpt": "The 16:10 aspect ratio shows noticeably more code lines at once.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-13"}
+    ]
+  },
+  {
+    "id": "lp_04",
+    "name": "Lenovo IdeaPad Slim 5",
+    "brand": "Lenovo",
+    "category": "laptops",
+    "image": "assets/images/products/lenovo_ideapad_slim_5.png",
+    "imageGallery": [
+      "assets/images/products/lenovo_ideapad_slim_5.png"
+    ],
+    "price": 62990,
+    "rating": 4.6,
+    "reviewCount": 164,
+    "reviewCoverage": 0.89,
+    "isFeatured": true,
+    "isTrending": true,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "All-aluminium ultraportable laptop with crisp 16:10 WUXGA display, top-notch keyboard and strong battery efficiency, though RAM is soldered.",
+    "specifications": {
+      "Display": "14-inch / 16-inch WUXGA 16:10 IPS (300 nits)",
+      "Processor": "AMD Ryzen 7 / Core Ultra 5 class",
+      "Memory & Storage": "16 GB LPDDR5 / 512 GB SSD",
+      "Battery": "56.6 Whr (~9 hours class)",
+      "Weight": "1.46 kg",
+      "OS": "Windows 11 Home"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 134, "neutralCount": 20, "negativeCount": 6},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 128, "neutralCount": 22, "negativeCount": 10},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 132, "neutralCount": 20, "negativeCount": 8},
+      {"aspectKey": "keyboard_trackpad", "aspectLabel": "Keyboard & Trackpad", "positiveCount": 140, "neutralCount": 14, "negativeCount": 6},
+      {"aspectKey": "thermals", "aspectLabel": "Thermals", "positiveCount": 122, "neutralCount": 26, "negativeCount": 12},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 136, "neutralCount": 18, "negativeCount": 6},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 116, "neutralCount": 28, "negativeCount": 16}
+    ],
+    "strengths": [
+      "All-metal MIL-STD chassis with tactile Lenovo keyboard",
+      "Strong 56.6 Whr battery for all-day campus sessions",
+      "Quiet thermals and bright 300-nit 16:10 screen"
+    ],
+    "weaknesses": [
+      "Soldered 16 GB RAM cannot be upgraded later",
+      "Single USB-A port layout requires a dongle for many devices"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_lp04_1", "aspectKey": "battery", "sentimentLabel": "Positive", "excerpt": "Handles a full day of lectures and Python notebooks without the charger.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-18"}
+    ]
+  },
+  {
+    "id": "lp_05",
+    "name": "Acer Aspire 5",
+    "brand": "Acer",
+    "category": "laptops",
+    "image": "assets/images/products/acer_aspire_5.png",
+    "imageGallery": [
+      "assets/images/products/acer_aspire_5.png"
+    ],
+    "price": 48990,
+    "rating": 4.2,
+    "reviewCount": 124,
+    "reviewCoverage": 0.77,
+    "isFeatured": false,
+    "isTrending": false,
+    "dataSourceLabel": "Synthetic Demo Dataset",
+    "description": "Budget-friendly productivity laptop offering rich port selection and dual upgrade slots, balanced by basic colour accuracy and plastic lower deck.",
+    "specifications": {
+      "Display": "15.6-inch FHD IPS",
+      "Processor": "Intel Core i5 (12th/13th Gen)",
+      "Memory & Storage": "16 GB RAM / 512 GB SSD",
+      "Battery": "50 Whr",
+      "Weight": "1.78 kg",
+      "Ports": "Thunderbolt 4, HDMI, RJ45 Ethernet, 2x USB-A"
+    },
+    "aspectSentiments": [
+      {"aspectKey": "performance", "aspectLabel": "Performance", "positiveCount": 88, "neutralCount": 24, "negativeCount": 10},
+      {"aspectKey": "display", "aspectLabel": "Display", "positiveCount": 58, "neutralCount": 38, "negativeCount": 24},
+      {"aspectKey": "battery", "aspectLabel": "Battery", "positiveCount": 72, "neutralCount": 32, "negativeCount": 18},
+      {"aspectKey": "keyboard_trackpad", "aspectLabel": "Keyboard & Trackpad", "positiveCount": 78, "neutralCount": 28, "negativeCount": 14},
+      {"aspectKey": "thermals", "aspectLabel": "Thermals", "positiveCount": 76, "neutralCount": 30, "negativeCount": 16},
+      {"aspectKey": "build_quality", "aspectLabel": "Build Quality", "positiveCount": 70, "neutralCount": 34, "negativeCount": 18},
+      {"aspectKey": "price", "aspectLabel": "Price / Value", "positiveCount": 102, "neutralCount": 14, "negativeCount": 6}
+    ],
+    "strengths": [
+      "Excellent value under ₹50,000 with Thunderbolt 4 and Ethernet",
+      "Upgradeable memory and storage slots"
+    ],
+    "weaknesses": [
+      "45% NTSC screen colours look muted for design work",
+      "Trackpad feels basic compared to IdeaPad Slim 5"
+    ],
+    "reviewSamples": [
+      {"reviewId": "demo_lp05_1", "aspectKey": "price", "sentimentLabel": "Positive", "excerpt": "Hard to find 16 GB RAM and Thunderbolt under ₹50k elsewhere.", "sourceLabel": "Synthetic Demo Sample", "reviewDate": "2026-03-24"}
+    ]
+  }
+]

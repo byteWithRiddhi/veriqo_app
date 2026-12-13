@@ -1,0 +1,10 @@
+.venv/
+.env
+*.db
+*.sqlite
+__pycache__/
+*.py[cod]
+.pytest_cache/
+instance/
+data/
+app/ml/artifacts/*.joblib
